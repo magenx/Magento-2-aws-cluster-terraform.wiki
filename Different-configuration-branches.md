@@ -1,9 +1,8 @@
-Full AWS only configuration:  
+AWS only configuration :  
 https://github.com/magenx/Magento-2-aws-cluster-terraform
 
-Full AWS + Fastly configuration:  
+AWS + Packer + Fastly configuration :  
 https://github.com/magenx/Magento-2-aws-cluster-terraform/tree/fastly
 
-
-Starter configuration, for small shop, startup or devops:  
+Starter configuration, for small shop, startup or devops, AWS + Packer + [Cloudflare, Fastly, Section] :  
 https://github.com/magenx/Magento-2-aws-cluster-terraform/tree/start
